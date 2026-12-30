@@ -1,0 +1,1 @@
+import{B as e,Q as t,S as n,_ as r,w as i}from"../chunks/CLjSOJ6i.js";/* empty css                */var a=i(`<main class="side-work"><!></main>`);function o(i,o){var s=a(),c=e(s);r(c,()=>o.children),t(s),n(i,s)}export{o as component};

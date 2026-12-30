@@ -1,0 +1,1 @@
+:where(:root:has(.side-personal)){overscroll-behavior:none;background:#000}:where(:root:has(.side-personal)) body{background:#000;margin:0}:where(.side-personal),:where(.side-personal) *,:where(.side-personal) :before,:where(.side-personal) :after{box-sizing:border-box}

@@ -1,0 +1,1 @@
+var e={name:`Matt Dinkel`,email:`Matt@mdinkel.com`,description:`Matt Dinkel - Fractional CTO/CISO and Engineering Leadership for startups and small businesses.`},t=`mailto:${e.email}`;function n(e){return new Date(`${e}T00:00:00Z`).toLocaleDateString(`en-US`,{year:`numeric`,month:`long`,day:`numeric`,timeZone:`UTC`})}export{t as n,e as r,n as t};
